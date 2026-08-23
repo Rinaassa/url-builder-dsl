@@ -1,0 +1,1 @@
+class UrlBuilder { host(h) { this.h = h; return this.h; } } module.exports = { UrlBuilder };
